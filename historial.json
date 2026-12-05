@@ -6346,6 +6346,20 @@
   ],
   "real": null
  },
+ "560700": {
+  "an": "Tottenham Hotspur FC",
+  "comp": "ENG",
+  "d": "2026-12-19",
+  "gl": 1.9,
+  "gv": 0.96,
+  "hn": "Liverpool FC",
+  "p": [
+   0.6058,
+   0.2162,
+   0.178
+  ],
+  "real": null
+ },
  "564668": {
   "an": "RC Deportivo La Coruña",
   "comp": "ESP",
@@ -8527,6 +8541,20 @@
    0.8548,
    0.104,
    0.0412
+  ],
+  "real": null
+ },
+ "564795": {
+  "an": "Málaga CF",
+  "comp": "ESP",
+  "d": "2026-12-20",
+  "gl": 1.65,
+  "gv": 0.76,
+  "hn": "Rayo Vallecano de Madrid",
+  "p": [
+   0.6043,
+   0.2496,
+   0.1461
   ],
   "real": null
  },
