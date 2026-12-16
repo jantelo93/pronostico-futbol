@@ -9949,7 +9949,7 @@
  "564809": {
   "an": "Getafe CF",
   "comp": "ESP",
-  "d": "2027-01-10",
+  "d": "2027-01-08",
   "gl": 1.19,
   "gv": 0.83,
   "hn": "Elche CF",
@@ -9985,6 +9985,48 @@
    0.0804,
    0.1582,
    0.7614
+  ],
+  "real": null
+ },
+ "564812": {
+  "an": "Rayo Vallecano de Madrid",
+  "comp": "ESP",
+  "d": "2027-01-09",
+  "gl": 1.3,
+  "gv": 1.03,
+  "hn": "RC Deportivo La Coruña",
+  "p": [
+   0.4242,
+   0.294,
+   0.2818
+  ],
+  "real": null
+ },
+ "564813": {
+  "an": "Real Racing Club de Santander",
+  "comp": "ESP",
+  "d": "2027-01-09",
+  "gl": 2.67,
+  "gv": 0.87,
+  "hn": "Club Atlético de Madrid",
+  "p": [
+   0.7715,
+   0.1501,
+   0.0784
+  ],
+  "real": null
+ },
+ "564817": {
+  "an": "Málaga CF",
+  "comp": "ESP",
+  "d": "2027-01-09",
+  "gl": 2.08,
+  "gv": 0.67,
+  "hn": "Valencia CF",
+  "p": [
+   0.7257,
+   0.1867,
+   0.0876
   ],
   "real": null
  },
